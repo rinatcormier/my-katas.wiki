@@ -8,7 +8,7 @@ Print content of the directory in human readable view as list including hidden f
 `ls -lAh`
 </details>
 
-## Hotkeys
+## [Hotkeys](https://habr.com/ru/companies/lanit/articles/537596/)
 Bash terminal works in emacs mode by default.
 
 _As Meta key used Alt or Esc._
