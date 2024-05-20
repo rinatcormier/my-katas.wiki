@@ -8,6 +8,15 @@ Print content of the directory in human readable view as list including hidden f
 `ls -lAh`
 </details>
 
+## Hotkeys
+Bash terminal works in emacs mode by default.
+
+_As Meta key used Alt or Esc._
+
+Move forward by one word: Meta-f
+
+Move backward by one word: Meta-b
+
 ***
 
 # Ввод / вывод
