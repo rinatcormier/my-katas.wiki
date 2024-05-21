@@ -13,9 +13,17 @@ Bash terminal works in emacs mode by default.
 
 _As Meta key used Alt or Esc._
 
-Move forward by one word: Meta-f
+Move forward by one word: __Meta-f__
 
-Move backward by one word: Meta-b
+Move backward by one word: __Meta-b__
+
+If you want to type some special character of some key (e.g. <tab> symbol by pressing Tab key or <enter> symbol by pressing Enter key) then you should press __Ctrl-y__ then press any special key. References: [habr](https://habr.com/ru/companies/lanit/articles/537596/#:~:text=Ctrl%2Dv%20%E2%80%93%20%D0%B2%D0%B2%D0%BE%D0%B4%20%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B5%D0%B3%D0%BE%20%D1%81%D0%B8%D0%BC%D0%B2%D0%BE%D0%BB%D0%B0), [youtube](https://youtu.be/nRDtJ6JkGIk?si=RASDzAs_tn9YcvFI&t=1143).
+
+Cut one word backward: __Ctrl-w__
+
+Paste from buffer: __Ctrl-y__ (works in coupling with __Meta-y__, which extract from buffer previous value instead of last one)
+
+Undo last change: __Ctrl-___ (i.e. __Ctrl+Shift+-__)
 
 ***
 
