@@ -3,6 +3,10 @@
 
 [Reference link](https://askubuntu.com/questions/975827/whats-a-good-free-vpn-for-ubuntu)
 
+***
+
 Resources:
+
 https://documentation.ubuntu.com/server/how-to/security/install-openvpn/
+
 https://habr.com/ru/companies/ruvds/articles/530944/
