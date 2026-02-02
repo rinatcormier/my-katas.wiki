@@ -1,1 +1,3 @@
-Welcome to the my-katas wiki!
+My wiki
+* one
+* two
