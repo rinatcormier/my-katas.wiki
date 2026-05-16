@@ -84,3 +84,7 @@ Then, additionally, you can also “clean” your system from unnecessary packag
 sudo apt autoremove
 sudo rm /etc/apt/sources.list.d/virtualbox.list
 ```
+
+---
+
+Source: https://linuxiac.com/how-to-install-virtualbox-on-ubuntu-24-04-lts/ or via Web Archive https://web.archive.org/web/20260304134050/https://linuxiac.com/how-to-install-virtualbox-on-ubuntu-24-04-lts/
