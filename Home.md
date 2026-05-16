@@ -6,4 +6,4 @@ My wiki
     * [My configuration](https://github.com/rinatcormier/my-katas/wiki/Intellij-IDEA.-My-configuration)
 * Vagrant and VirtualBox
     * [How to Install VirtualBox 7.2 on Ubuntu 24.04 LTS](https://github.com/rinatcormier/my-katas/wiki/Vagrant-and-VirtualBox)
-    * []()
+    * [VirtualBox troubleshooting on Ubuntu](https://github.com/rinatcormier/my-katas/wiki/VirtualBox-troubleshooting-on-Ubuntu)
