@@ -416,10 +416,6 @@ ssh -p 43921 -i ~/.ssh/id_ed25519 user_name@__your_ip__
 >
 > Права `0644` у `.pub`-файла — это норма, менять их не нужно. Проблема не в правах, а в том, что указан не тот файл: уберите `.pub` из команды.
 
----
-# ОСТАНОВИЛСЯ ЗДЕСЬ
----
-
 Пароль спрашивать не должно (только парольную фразу ключа, если вы её задавали). Если пароль всё ещё запрашивается, диагностируйте так:
 
 ```bash
@@ -503,7 +499,7 @@ PubkeyAuthentication yes
 KbdInteractiveAuthentication no
 ```
 
-`KbdInteractiveAuthentication no` нужен потому, что иначе пароль может по-прежнему приниматься через PAM-механизм keyboard-interactive. (В старых конфигах эта директива называлась `ChallengeResponseAuthentication`; в 24.04 и 26.04 используйте только новое имя.)
+`KbdInteractiveAuthentication no` нужен потому, что иначе пароль может по-прежнему приниматься через PAM-механизм keyboard-interactive. (В старых конфигах эта директива называлась `ChallengeResponseAuthentication`.)
 
 Ещё раз про `/etc/ssh/sshd_config.d/` — если там осталось `PasswordAuthentication yes`, оно победит. Поэтому проверяем не файл, а результат:
 
@@ -532,6 +528,10 @@ ssh -o PubkeyAuthentication=no user_name@__your_ip__ -p 43921
 
 <details>
 <summary>Развернуть полный набор директив с пояснениями</summary>
+
+---
+# ОСТАНОВИЛСЯ ЗДЕСЬ
+---
 
 ```
 Port 43921                          # нестандартный порт (см. п. 6.3 про socket activation)
